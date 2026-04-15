@@ -1,0 +1,42 @@
+{
+  "Renewal Term": [
+    {
+      "clause_type": "Renewal Term",
+      "extracted_span": "This Agreement has an initial term of 364 days from the Effective Date (the \"Initial Term\") with automatic one (1) year renewals on the anniversary of the Effective Date thereafter (\"Automatic Renewal'').",
+      "confidence": "high"
+    }
+  ],
+  "Notice Period To Terminate Renewal": [
+    {
+      "clause_type": "Notice Period To Terminate Renewal",
+      "extracted_span": "Notwithstanding the foregoing, either Party may terminate the Agreement by providing written notice to the other Party no later than six (6) months before the Automatic Renewal.",
+      "confidence": "high"
+    }
+  ],
+  "Exclusivity": [
+    {
+      "clause_type": "Exclusivity",
+      "extracted_span": "CLIENT agrees to retain the Services of CONSULTANT hereunder on an exclusive basis for the Russian Federation Venture",
+      "confidence": "high"
+    },
+    {
+      "clause_type": "Exclusivity",
+      "extracted_span": "c) CLIENT agrees to retain the Services of CONSULTANT hereunder on an exclusive basis for the Russian Federation Venture",
+      "confidence": "high"
+    }
+  ],
+  "Competitive Restriction Exception": [
+    {
+      "clause_type": "Competitive Restriction Exception",
+      "extracted_span": "provided, however, CLIENT agrees that CONSULTANT and its agents may perform similar or different services in the Russian Federation for other persons or entities whether or not they are competitors ofCLIENT.",
+      "confidence": "high"
+    }
+  ],
+  "Anti-Assignment": [
+    {
+      "clause_type": "Anti-Assignment",
+      "extracted_span": "Except as set forth above, this Agreement shall not be assignable by CLIENT or CONSULTANT or by any business entity resulting from any merger or consolidation or to which assets shall be sold or transferred, except (i) to the continuing corporation in, or the corporation resulting from, and as an incident of, any such merger or consolidation, or (ii)to the corporation to which such assets shall be sold or transferred and as an incident of such sale or transfer.",
+      "confidence": "high"
+    }
+  ]
+}

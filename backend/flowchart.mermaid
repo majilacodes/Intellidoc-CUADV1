@@ -1,0 +1,48 @@
+---
+config:
+  layout: elk
+---
+flowchart TB
+
+    subgraph U["User Layer"]
+        A["User uploads Contract PDF"]
+        Q["User asks open-ended questions (QnA)"]
+    end
+
+    subgraph P["Pre-Processing Layer"]
+        B["PDF → Text Extraction (pdfplumber)"]
+        C["Smart Chunking (800 words, overlap)"]
+    end
+
+    subgraph E["Embedding Layer"]
+        D["Generate Embeddings (text-embedding-3-large)"]
+    end
+
+    subgraph V["Legal Clause Knowledge Base (Supabase + CUAD)"]
+        V1["13k Lawyer-Annotated Clauses from CUAD"]
+        V2["Clause Embeddings + Metadata (clause_type)"]
+        V3["Vector Similarity Search (top-k)"]
+    end
+
+    subgraph R["Reasoning Layer (Gemini-2.5-flash)"]
+        R1["Chunk Text + Top CUAD Matches"]
+        R2["Clause Type Identification"]
+        R3["Exact Span Extraction"]
+        R4["Risk & Meaning Explanation"]
+    end
+
+    subgraph O["Outputs"]
+        O1["Structured Clause Map"]
+        O2["Risk Analysis Report"]
+        O3["Grounded Answers for QnA"]
+    end
+
+    A --> B --> C --> D --> V3
+    V1 --> V2 --> V3
+    V3 --> R1
+    C --> R1
+    R1 --> R2 --> R3 --> R4
+    R4 --> O1
+    R4 --> O2
+    O1 --> Q
+    Q --> O3

@@ -1,0 +1,5 @@
+Standard Mode: Identify structural issues such as formatting inconsistencies, missing clauses, or incorrect cross-references.
+
+Moderate Mode: Recommend commercially relevant redlines and suggest alternative language based on institutional clause libraries and drafting standards.
+
+Critical Mode: Automatically flags every high-risk provision (such as indemnity, limitation of liability, data protection, and termination clauses) and trigger mandatory human approval workflows prior to finalization.
